@@ -1,4 +1,5 @@
 # DOMAIN-SUFFIX,foodlion.com
+DOMAIN-SUFFIX,tw
 DOMAIN-KEYWORD,robinhood
 DOMAIN-KEYWORD,interactivebrokers
 DOMAIN-SUFFIX,spankbang.com
@@ -10,7 +11,7 @@ DOMAIN-SUFFIX,pnc.com
 # DOMAIN-SUFFIX,chatgpt.com
 # DOMAIN-SUFFIX,vk.com
 # DOMAIN-SUFFIX,vkvideo.ru
-# DOMAIN-KEYWORD,github
+DOMAIN-KEYWORD,github
 DOMAIN-SUFFIX,app.discuss.io
 DOMAIN-SUFFIX,wikipedia.org
 DOMAIN-SUFFIX,live.com
